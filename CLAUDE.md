@@ -98,7 +98,7 @@ The structured data keeps `inLanguage: "ru"` for such episodes.
   episode or post titles, which may be in Russian.
 - The six floral shapes live in `assets/shapes/sprite.svg`.
 - The site copy is in English. No third-party fonts or trackers; analytics
-  loads only after cookie consent (`ANALYTICS_ID` in `js/main.js`, still empty).
+  loads only after cookie consent (`ANALYTICS_ID` in `js/main.js`, a Google Tag Manager container).
 - Cut-out portraits are a JPEG plus a PNG alpha mask applied with CSS `mask`
   (AVIF with alpha renders empty in Chromium).
 

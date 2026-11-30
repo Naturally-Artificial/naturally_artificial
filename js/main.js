@@ -5,9 +5,10 @@
 // so storing it doesn't require the very consent it records.
 // ---------------------------------------------------------------------------
 
-// Put the Google Analytics Measurement ID here (looks like "G-XXXXXXXXXX").
-// While it is empty the banner still works and nothing is ever loaded.
-const ANALYTICS_ID = "";
+// A Google Tag Manager container ("GTM-XXXXXXX") or a Google Analytics
+// Measurement ID ("G-XXXXXXXXXX"). While it is empty the banner still works
+// and nothing is ever loaded.
+const ANALYTICS_ID = "GTM-T3NFMQM3";
 
 const CONSENT_KEY = "na-cookie-consent";
 
@@ -31,16 +32,22 @@ function loadAnalytics() {
   if (!ANALYTICS_ID || window.__analyticsLoaded) return;
   window.__analyticsLoaded = true;
 
+  window.dataLayer = window.dataLayer || [];
   const tag = document.createElement("script");
   tag.async = true;
-  tag.src = `https://www.googletagmanager.com/gtag/js?id=${ANALYTICS_ID}`;
-  document.head.appendChild(tag);
 
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { window.dataLayer.push(arguments); }
-  window.gtag = gtag;
-  gtag("js", new Date());
-  gtag("config", ANALYTICS_ID, { anonymize_ip: true });
+  if (ANALYTICS_ID.startsWith("GTM-")) {
+    // Tag Manager: the tags themselves are set up in the container
+    window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+    tag.src = `https://www.googletagmanager.com/gtm.js?id=${ANALYTICS_ID}`;
+  } else {
+    function gtag() { window.dataLayer.push(arguments); }
+    window.gtag = gtag;
+    gtag("js", new Date());
+    gtag("config", ANALYTICS_ID, { anonymize_ip: true });
+    tag.src = `https://www.googletagmanager.com/gtag/js?id=${ANALYTICS_ID}`;
+  }
+  document.head.appendChild(tag);
 }
 
 function showConsentBanner() {
