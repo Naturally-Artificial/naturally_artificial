@@ -34,8 +34,8 @@ Key facts:
 
 ## Episodes
 
-- [Venture Capital vs Private Equity: Golf With Oleg Khusaenov, Zubr Capital](https://www.youtube.com/watch?v=miIiP_dRMVk) — 2026-11-24 (English dubbing)
-- [AI and jobs: 99% of people jobless by 2030](https://www.youtube.com/watch?v=fUdHpcFmN1E) — 2026-11-10
+- [Venture Capital vs Private Equity: Golf with Oleg Khusaenov, Zubr Capital](https://www.youtube.com/watch?v=miIiP_dRMVk) — 2026-11-24 (In Russian)
+- [Is AI the only thing worth investing in? No: medicine, energy, new food](https://www.youtube.com/watch?v=fUdHpcFmN1E) — 2026-11-10
 - [Community Marketing Meets AI Agents](https://www.youtube.com/watch?v=OXdG7ZKNKec) — 2026-10-27
 - [From Copilot to AI Co-Founder: Yury Melnichek & Alexander Chekan](https://www.youtube.com/watch?v=ULoiS1FQCX4) — 2026-10-13
 - [Ban AI or Invest In It? The State of Gaming Marketing — Jonathan Hill, Founder of 1minus1](https://www.youtube.com/watch?v=Xxs1z9oZeqI) — 2026-09-08
@@ -44,17 +44,18 @@ Key facts:
 - [The Secret to Going From AI Tool to AI-First. Recorded at AI Cyprus Expo 2026](https://www.youtube.com/watch?v=lfZ1vMi8nns) — 2026-06-30
 - [The Gameoutsiders. The Teaser](https://www.youtube.com/watch?v=AmPqaVAkezw) — 2026-06-19
 - [Creative Agency in Gaming — Easiest Biz to Start. Alex Brodsky, Co-Founder & CEO @ Playsense](https://www.youtube.com/watch?v=fNa5AA96PeE) — 2026-06-10
-- [How Much Does a Flight School Actually Make? Flying & Around-the-World Budget with Andrey Borisevich](https://www.youtube.com/watch?v=tUY8yHk4-tE) — 2026-05-07 (English dubbing)
+- [Flight School in Florida: Flying with Andrei Borisevich and Pricing a Round-the-World Trip](https://www.youtube.com/watch?v=tUY8yHk4-tE) — 2026-05-07 (In Russian)
 - [AI Backlash & Post-Pandemic Hangover — Thaine Lyman, xActivision, xWargaming](https://www.youtube.com/watch?v=UvuwpvJGiWs) — 2026-04-09
-- [Startup idea → Prototype → Pitch to investors. In 1 hackathon day](https://www.youtube.com/watch?v=IYxKxLn-d0M) — 2026-03-19 (English dubbing)
+- [Startup Idea → Prototype → Investor Pitch. One Day at a Hackathon](https://www.youtube.com/watch?v=IYxKxLn-d0M) — 2026-03-19 (In Russian)
 - [Slow Decisions Kill Startups. Fast Ones Save Them — Uri Levine, co-founder of Waze & Moovit](https://www.youtube.com/watch?v=Zn6nX4DWP98) — 2026-02-26
-- [Mitra Geranin: how to build the #1 auto classified in the country](https://www.youtube.com/watch?v=GC7OdSC-JMw) — 2026-02-04 (In Russian, English subtitles)
+- [Mitra Geranin: How to Build a Country's No. 1 Car Classifieds Site](https://www.youtube.com/watch?v=GC7OdSC-JMw) — 2026-02-04 (In Russian)
 - [AI in Real Estate & Dentistry: Now Is the Moment of Shift](https://www.youtube.com/watch?v=TX0bCQ1vttw) — 2026-01-29
 - [PropTech Is Minting the Next Wave of Billionaires](https://www.youtube.com/watch?v=TfTg9HMDQTM) — 2026-01-13
-- [Can’t manage AI agents? You’re fired. Leadership in the new industrial reality](https://www.youtube.com/watch?v=1QxBQd8UVgY) — 2025-12-22 (In Russian, English subtitles)
+- [Can't Manage AI Agents? You're Fired! Leadership in a New Industrial Reality](https://www.youtube.com/watch?v=1QxBQd8UVgY) — 2025-12-22 (In Russian)
 
 ## Latest posts
 
+- [Two birthdays today.](https://naturallyartificial.com/blog/two-birthdays-today-my-second-son-and-chatgpt-3-5-platon) — 2026-11-30
 - [Do you still have sex, or do you already play golf?🏌️‍♂️My first…](https://naturallyartificial.com/blog/do-you-still-have-sex-or-do-you-already-play-golf-my-first) — 2026-11-24
 - [By the way, folks, 😇Placy’s first ad is out.](https://naturallyartificial.com/blog/by-the-way-folks-placy-s-first-ad-is-out-38-seconds-to-get) — 2026-11-20
 - [Folks, an update from 😇Placy, a 2.5-year-old PropTech startup…](https://naturallyartificial.com/blog/folks-an-update-from-placy-a-2-5-year-old-proptech-startup) — 2026-11-17
@@ -94,7 +95,6 @@ Key facts:
 - [September 10–13, Limassol.](https://naturallyartificial.com/blog/september-10-13-limassol-r-founders-is-running-a-four-day) — 2026-08-05
 - [Spent the week fighting Eleven Labs, Veed, and Descript, trying…](https://naturallyartificial.com/blog/spent-the-week-fighting-eleven-labs-veed-and-descript-trying) — 2026-08-01
 - [Every Mediterranean company I've seen is adding AI.](https://naturallyartificial.com/blog/every-mediterranean-company-i-ve-seen-is-adding-ai-none-are) — 2026-07-27
-- [Writers complain that AI kills their creativity.](https://naturallyartificial.com/blog/writers-complain-that-ai-kills-their-creativity-seriously) — 2026-07-23
 
 ## Optional
 
