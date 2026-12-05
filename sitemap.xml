@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://naturallyartificial.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://naturallyartificial.com/show</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://naturallyartificial.com/sponsors</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://naturallyartificial.com/guests</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://naturallyartificial.com/presskit</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -48,6 +48,16 @@
   <url>
     <loc>https://naturallyartificial.com/blog/</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://naturallyartificial.com/blog/folks-look-at-this-logic-anthropic-and-openai-burn-cash-like</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://naturallyartificial.com/blog/i-call-myself-a-belarusian-cypriot-first-businesses-in-minsk</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://naturallyartificial.com/blog/slopaganda-low-quality-propaganda-made-with-ai-and-pushed</loc>
