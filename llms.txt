@@ -34,6 +34,7 @@ Key facts:
 
 ## Episodes
 
+- [A story of the PropTech startup Placy AI told by its founders](https://www.youtube.com/watch?v=bl5IXxs8s_Y) — 2026-12-08
 - [Venture Capital vs Private Equity: Golf With Oleg Khusaenov, Zubr Capital](https://www.youtube.com/watch?v=miIiP_dRMVk) — 2026-11-24 (In Russian)
 - [Is AI the only thing worth investing in? Medicine, energy, new food](https://www.youtube.com/watch?v=fUdHpcFmN1E) — 2026-11-10
 - [Community Marketing Meets AI Agents](https://www.youtube.com/watch?v=OXdG7ZKNKec) — 2026-10-27
@@ -55,6 +56,7 @@ Key facts:
 
 ## Latest posts
 
+- [HYPE.](https://naturallyartificial.com/blog/hype-crash-fit-a-true-story-of-our-ai-proptech-startup-told) — 2026-12-08
 - [Folks, look at this logic: • Anthropic and OpenAI burn cash like…](https://naturallyartificial.com/blog/folks-look-at-this-logic-anthropic-and-openai-burn-cash-like) — 2026-12-04
 - [I call myself a Belarusian Cypriot.](https://naturallyartificial.com/blog/i-call-myself-a-belarusian-cypriot-first-businesses-in-minsk) — 2026-12-04
 - [SLOPAGANDA Low-quality propaganda made with AI and pushed…](https://naturallyartificial.com/blog/slopaganda-low-quality-propaganda-made-with-ai-and-pushed) — 2026-12-02
@@ -94,7 +96,6 @@ Key facts:
 - [You know, what was the weirdest question that investors asked me?](https://naturallyartificial.com/blog/you-know-what-was-the-weirdest-question-that-investors-asked) — 2026-08-14
 - [A space for honest conversations about business and investment.](https://naturallyartificial.com/blog/a-space-for-honest-conversations-about-business-and) — 2026-08-13
 - [— Sergey, I bought bitcoin in 2023 at $22K!](https://naturallyartificial.com/blog/sergey-i-bought-bitcoin-in-2023-at-22k-wow-how-much-0-0001) — 2026-08-09
-- [AI is an excuse to fire people in gaming.](https://naturallyartificial.com/blog/ai-is-an-excuse-to-fire-people-in-gaming-not-about) — 2026-08-05
 
 ## Optional
 
